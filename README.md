@@ -35,20 +35,28 @@ Place the screenshots in a repository folder named `screenshots/` and use these 
 
 | Settings / theme |
 |---|
+| <img width="1917" height="912" alt="Settings" src="https://github.com/user-attachments/assets/d48766b5-ba3b-470b-8b6e-fe539d2236ef" />
+ |
+
+| Light theme |
+|---|
+| <img width="935" height="468" alt="Screenshot 2026-12-13 202648" src="https://github.com/user-attachments/assets/cfa41152-8458-4c74-9072-2533c1a934a1" />
+ |
+
+| Movie details |
+|---|
 | <img width="1917" height="912" alt="Screenshot 2026-12-13 202452" src="https://github.com/user-attachments/assets/d48766b5-ba3b-470b-8b6e-fe539d2236ef" />
  |
 
-| Light theme | Movie details |
-|---|---|
-| <img width="1907" height="916" alt="Light Mode" src="https://github.com/user-attachments/assets/062f6c2a-bbab-4d7b-a21d-332b4ee63c96" />
- |
-
-| Favorites / history | Search result example |
-|---|---|
+| Favorites / history |
+|---|
 | <img width="1920" height="1080" alt="Screenshot 2026-12-14 112732" src="https://github.com/user-attachments/assets/03dd3e29-68d3-4e8a-b617-dc3ed10c6cb1" />
  |
 
-More screenshots can be found in the `screenshots/` directory once added.
+| Search result example |
+|---|
+| <img width="1920" height="1080" alt="Screenshot 2026-12-14 110549" src="https://github.com/user-attachments/assets/1ff83047-a3c1-419e-8ed2-7450e23505dc" />
+ |
 
 ## Prototype status and limitations
 
