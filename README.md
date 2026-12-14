@@ -40,12 +40,12 @@ Place the screenshots in a repository folder named `screenshots/` and use these 
 
 | Light theme |
 |---|
-| <img width="935" height="468" alt="Screenshot 2026-12-13 202648" src="https://github.com/user-attachments/assets/cfa41152-8458-4c74-9072-2533c1a934a1" />
+| <img width="1907" height="916" alt="Screenshot 2026-12-13 202550" src="https://github.com/user-attachments/assets/d74fb7ba-c3cc-4d5b-9d76-5a6c28da4060" />
  |
 
 | Movie details |
 |---|
-| <img width="1917" height="912" alt="Screenshot 2026-12-13 202452" src="https://github.com/user-attachments/assets/d48766b5-ba3b-470b-8b6e-fe539d2236ef" />
+| <img width="935" height="468" alt="Screenshot 2026-12-13 202648" src="https://github.com/user-attachments/assets/cfa41152-8458-4c74-9072-2533c1a934a1" />
  |
 
 | Favorites / history |
