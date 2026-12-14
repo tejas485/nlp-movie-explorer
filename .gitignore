@@ -1,0 +1,27 @@
+@"
+# Flutter build/cache
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+
+# Large datasets
+frontend/assets/data/TMDB_movie_dataset_v11.csv
+*.xlsx
+*.xls
+
+# Local AI models
+models/
+frontend/models/
+*.gguf
+*.onnx
+
+# Generated databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets
+.env
+.env.*
+"@ | Set-Content .gitignore
