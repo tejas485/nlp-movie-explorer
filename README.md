@@ -28,9 +28,14 @@ The project is a practical exploration of how natural-language processing and lo
 
 Place the screenshots in a repository folder named `screenshots/` and use these filenames (or update the paths below to match your filenames):
 
-| Discover / search | Settings / theme |
-|---|---|
+| Discover / search |
+|---|
 | <img width="1920" height="1080" alt="Home Screen" src="https://github.com/user-attachments/assets/7bbc53e8-9b95-4c6c-9e51-8ef6fdfbc429" />
+ |
+
+| Settings / theme |
+|---|
+| <img width="1917" height="912" alt="Screenshot 2026-12-13 202452" src="https://github.com/user-attachments/assets/d48766b5-ba3b-470b-8b6e-fe539d2236ef" />
  |
 
 | Light theme | Movie details |
