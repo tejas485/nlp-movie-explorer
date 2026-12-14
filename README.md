@@ -30,15 +30,18 @@ Place the screenshots in a repository folder named `screenshots/` and use these 
 
 | Discover / search | Settings / theme |
 |---|---|
-| ![Discover screen](screenshots/discover-dark.png) | ![Settings panel](screenshots/settings-dark.png) |
+| <img width="1920" height="1080" alt="Home Screen" src="https://github.com/user-attachments/assets/7bbc53e8-9b95-4c6c-9e51-8ef6fdfbc429" />
+ |
 
 | Light theme | Movie details |
 |---|---|
-| ![Light theme](screenshots/discover-light.png) | ![Movie details](screenshots/movie-details.png) |
+| <img width="1907" height="916" alt="Light Mode" src="https://github.com/user-attachments/assets/062f6c2a-bbab-4d7b-a21d-332b4ee63c96" />
+ |
 
 | Favorites / history | Search result example |
 |---|---|
-| ![Favorites or history](screenshots/favorites-history.png) | ![Search results](screenshots/search-results.png) |
+| <img width="1920" height="1080" alt="Screenshot 2026-12-14 112732" src="https://github.com/user-attachments/assets/03dd3e29-68d3-4e8a-b617-dc3ed10c6cb1" />
+ |
 
 More screenshots can be found in the `screenshots/` directory once added.
 
